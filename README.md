@@ -30,6 +30,11 @@ Python, Pandas, Matplotlib, Seaborn, Google Colab (Jupyter Notebook)
 - Automatic cars have a higher median price than manual cars, but also more power.
 - Maximum power has the strongest correlation with selling price (0.75).
 
+## Google Drive
+You can also access the project files through the Google Drive link below:
+
+[Click here to access the project files](https://colab.research.google.com/drive/1ijt-xt1uUOP7qZBOfVVsn0cvLdTLxG87?usp=sharing)
+
 ## Conclusion
 Used car price is associated with several factors, including power, transmission, age and brand. Kilometres driven shows only a weak relationship.
 
