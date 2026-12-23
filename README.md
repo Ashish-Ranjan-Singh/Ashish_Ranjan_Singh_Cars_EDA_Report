@@ -17,7 +17,7 @@ This project focuses on performing Exploratory Data Analysis (EDA) on a used car
 - Jupyter Notebook
 
 ## Project Contents
-- `Ashish_Ranjan_Singh_Cars_EDA_Project (2).ipynb` – Jupyter Notebook containing the analysis and visualizations.
+- `Ashish_Ranjan_Singh_Cars_EDA_Project.ipynb` – Jupyter Notebook containing the analysis and visualizations.
 - `cardekho_dataset.csv` – Dataset used for the analysis.
 - `Ashish_Ranjan_Singh_Cars_EDA_Report.pdf` – Final project report.
 
